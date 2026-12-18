@@ -21,7 +21,7 @@ nav .wrap{display:flex;align-items:center;justify-content:space-between;height:6
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:var(--a);color:#fff;font:600 16px/1 Inter,system-ui,sans-serif;padding:15px 24px;border-radius:6px;white-space:nowrap;min-height:48px;transition:transform .15s}
 .btn:hover{transform:translateY(-1px)}
 .btn.alt{background:transparent;color:#fff;box-shadow:inset 0 0 0 2px rgba(255,255,255,.85)}
-.hero{position:relative;min-height:min(88vh,760px);display:flex;align-items:flex-end;color:#fff;background:#111 url('https://images.unsplash.com/photo-1607860108855-64acf2078ed9?w=1600&q=70&auto=format&fit=crop') center/cover}
+.hero{position:relative;overflow:hidden;min-height:min(88vh,760px);display:flex;align-items:flex-end;color:#fff;background:#111 url('https://images.unsplash.com/photo-1607860108855-64acf2078ed9?w=1600&q=70&auto=format&fit=crop') center/cover}
 .hero:before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.15) 0%,rgba(0,0,0,.35) 45%,rgba(0,0,0,.82) 100%)}
 .hero .wrap{position:relative;padding-bottom:clamp(40px,7vw,88px);padding-top:120px;width:100%}
 .kick{font:600 14px/1 Inter,system-ui,sans-serif;letter-spacing:.06em;color:var(--a);margin-bottom:16px;text-transform:uppercase}
@@ -85,8 +85,26 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
  footer{padding-bottom:110px}
  .gal{grid-template-rows:180px 140px 140px}
 }
+.svc div{position:relative;overflow:hidden}
+.ic{width:48px;height:48px;border-radius:12px;display:grid;place-items:center;background:color-mix(in srgb,var(--a) 16%,transparent);margin-bottom:16px}
+.ic svg,.mot svg{width:26px;height:26px;fill:none;stroke:var(--a);stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.tick{background:var(--a);color:#fff;overflow:hidden;white-space:nowrap;font:700 15px/1 Inter,system-ui,sans-serif;letter-spacing:.08em;text-transform:uppercase;padding:14px 0}
+.tick span{display:inline-block;padding-right:40px;animation:tk 30s linear infinite}
+@keyframes tk{to{transform:translateX(-50%)}}
+.pole .hero:after{content:"";position:absolute;right:max(5vw,18px);top:0;bottom:0;width:22px;background:repeating-linear-gradient(-45deg,#c8102e 0 14px,#fff 14px 28px,#1d3f8a 28px 42px,#fff 42px 56px);box-shadow:0 0 0 4px rgba(255,255,255,.15);border-radius:0 0 12px 12px;opacity:.95}
+.tread .tick,.tread .final{background-image:repeating-linear-gradient(115deg,rgba(0,0,0,.14) 0 10px,transparent 10px 26px)}
+.tread .hero:after{content:"";position:absolute;left:0;right:0;bottom:0;height:14px;background:repeating-linear-gradient(90deg,var(--a) 0 28px,#111 28px 56px)}
+.papel .hero:after{content:"";position:absolute;left:0;right:0;top:0;height:46px;background:
+ radial-gradient(circle at 50% 100%,transparent 9px,transparent 0) ,
+ linear-gradient(90deg,#ff4b2b 0 16.6%,#ffc400 0 33.3%,#2ec27e 0 50%,#e83e8c 0 66.6%,#1f9bff 0 83.3%,#ff7a00 0);
+ -webkit-mask:radial-gradient(circle at 50% 100%,#0000 10px,#000 11px) 0 0/48px 46px;mask:radial-gradient(circle at 50% 100%,#0000 10px,#000 11px) 0 0/48px 46px;opacity:.95}
+.sparkle .hero:after{content:"✦ ✧ ✦";position:absolute;right:max(5vw,18px);top:110px;font-size:40px;letter-spacing:16px;color:#fff;opacity:.8;text-shadow:0 0 18px var(--a)}
+.drops .hero:after{content:"";position:absolute;inset:auto 0 0 0;height:120px;background:radial-gradient(circle at 10% 60%,rgba(124,196,255,.35) 0 6px,transparent 7px),radial-gradient(circle at 30% 30%,rgba(124,196,255,.3) 0 4px,transparent 5px),radial-gradient(circle at 70% 50%,rgba(124,196,255,.35) 0 7px,transparent 8px),radial-gradient(circle at 88% 25%,rgba(124,196,255,.3) 0 5px,transparent 6px)}
+.mot{display:flex;gap:10px;margin-bottom:14px}
+.mot span{width:42px;height:42px;border-radius:50%;display:grid;place-items:center;border:1.5px solid color-mix(in srgb,var(--a) 60%,transparent)}
+@media(prefers-reduced-motion:reduce){.tick span{animation:none}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}}
-</style></head><body>
+</style></head><body class="drops">
 <div class="pv">Website preview built for <b>Heavenly Shine Mobile Detailing</b> by Site to See. Not live yet.</div>
 <nav><div class="wrap"><a class="logo" href="#top">Heavenly Shine Mobile Detailing</a>
 <div class="links"><a href="#services">Services</a><a href="#why">Why us</a><a href="#gallery">Gallery</a><a href="#visit">Visit</a></div>
@@ -96,10 +114,11 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 <h1>Showroom shine, delivered to your driveway.</h1><p>Full interior and exterior detailing at your home or office, across Buda, Kyle, Austin and the Hill Country.</p>
 <div class="cta"><a class="btn" href="tel:+15124008541">Call to book</a><a class="btn alt" href="sms:+15124008541">Text us</a></div>
 <div class="badges"><span>5.0 stars, 58 reviews</span><span>We come to you</span><span>Mon to Sat</span></div></div></header>
-<section id="services"><div class="wrap"><div class="eyebrow">Services</div><h2>What we do best</h2><div class="svc"><div><h3>Full detail</h3><p>Inside and out, top to bottom.</p></div><div><h3>Interior deep clean</h3><p>Vacuum, shampoo and wipe-down of every surface.</p></div><div><h3>Exterior wash &amp; wax</h3><p>Hand wash and a protective shine.</p></div><div><h3>Paint care</h3><p>Bring back gloss and remove light swirls.</p></div><div><h3>Headlight restoration</h3><p>Clear lenses, brighter nights.</p></div><div><h3>Fleet &amp; family</h3><p>Multiple vehicles at one stop.</p></div></div>
+<div class="tick" aria-hidden="true"><span>Full detail · Interior deep clean · Wash &amp; wax · Paint care · We come to you · Full detail · Interior deep clean · Wash &amp; wax · Paint care · We come to you · Full detail · Interior deep clean · Wash &amp; wax · Paint care · We come to you · Full detail · Interior deep clean · Wash &amp; wax · Paint care · We come to you · </span><span>Full detail · Interior deep clean · Wash &amp; wax · Paint care · We come to you · Full detail · Interior deep clean · Wash &amp; wax · Paint care · We come to you · Full detail · Interior deep clean · Wash &amp; wax · Paint care · We come to you · Full detail · Interior deep clean · Wash &amp; wax · Paint care · We come to you · </span></div>
+<section id="services"><div class="wrap"><div class="eyebrow">Services</div><h2>What we do best</h2><div class="svc"><div><span class="ic"><svg viewBox="0 0 24 24"><path d="M3 16v-4l2-5h14l2 5v4z"/><circle cx="7" cy="17" r="2"/><circle cx="17" cy="17" r="2"/><path d="M3 12h18"/></svg></span><h3>Full detail</h3><p>Inside and out, top to bottom.</p></div><div><span class="ic"><svg viewBox="0 0 24 24"><path d="M12 2s7 8 7 13a7 7 0 0 1-14 0c0-5 7-13 7-13z"/></svg></span><h3>Interior deep clean</h3><p>Vacuum, shampoo and wipe-down of every surface.</p></div><div><span class="ic"><svg viewBox="0 0 24 24"><path d="M12 2l2 7 7 3-7 3-2 7-2-7-7-3 7-3z"/></svg></span><h3>Exterior wash &amp; wax</h3><p>Hand wash and a protective shine.</p></div><div><span class="ic"><svg viewBox="0 0 24 24"><path d="M12 2s7 8 7 13a7 7 0 0 1-14 0c0-5 7-13 7-13z"/></svg></span><h3>Paint care</h3><p>Bring back gloss and remove light swirls.</p></div><div><span class="ic"><svg viewBox="0 0 24 24"><path d="M12 2l2 7 7 3-7 3-2 7-2-7-7-3 7-3z"/></svg></span><h3>Headlight restoration</h3><p>Clear lenses, brighter nights.</p></div><div><span class="ic"><svg viewBox="0 0 24 24"><path d="M3 16v-4l2-5h14l2 5v4z"/><circle cx="7" cy="17" r="2"/><circle cx="17" cy="17" r="2"/><path d="M3 12h18"/></svg></span><h3>Fleet &amp; family</h3><p>Multiple vehicles at one stop.</p></div></div>
 <p class="note">Pricing depends on your vehicle's size and condition, so <a href='tel:+15124008541'>call for a quote</a>.</p></div></section>
 <section id="why" class="dark"><div class="wrap split"><img src="https://images.unsplash.com/photo-1601362840469-51e4d8d58785?w=1000&q=70&auto=format&fit=crop" alt="Inside the shop" loading="lazy">
-<div><div class="eyebrow">Why Heavenly</div><h2>Why people keep coming back</h2><div class="why"><div><h3>Five-star rated</h3><p>5.0 stars from 58 Google reviews.</p></div><div><h3>Zero hassle</h3><p>We bring water-ready gear right to you.</p></div><div><h3>Hill Country wide</h3><p>Buda, Kyle, Austin, Wimberley and more.</p></div></div></div></div></section>
+<div><div class="mot"><span><svg viewBox="0 0 24 24"><path d="M3 16v-4l2-5h14l2 5v4z"/><circle cx="7" cy="17" r="2"/><circle cx="17" cy="17" r="2"/><path d="M3 12h18"/></svg></span><span><svg viewBox="0 0 24 24"><path d="M12 2s7 8 7 13a7 7 0 0 1-14 0c0-5 7-13 7-13z"/></svg></span><span><svg viewBox="0 0 24 24"><path d="M12 2l2 7 7 3-7 3-2 7-2-7-7-3 7-3z"/></svg></span></div><div class="eyebrow">Why Heavenly</div><h2>Why people keep coming back</h2><div class="why"><div><h3>Five-star rated</h3><p>5.0 stars from 58 Google reviews.</p></div><div><h3>Zero hassle</h3><p>We bring water-ready gear right to you.</p></div><div><h3>Hill Country wide</h3><p>Buda, Kyle, Austin, Wimberley and more.</p></div></div></div></div></section>
 <section id="gallery"><div class="wrap"><div class="eyebrow">Gallery</div><h2>Recent shine</h2><div class="gal"><img src="https://images.unsplash.com/photo-1520340356584-f9917d1eea6f?w=900&q=70&auto=format&fit=crop" alt="Our work" loading="lazy"><img src="https://images.unsplash.com/photo-1605515298946-d062f2e9da53?w=900&q=70&auto=format&fit=crop" alt="Our work" loading="lazy"><img src="https://images.unsplash.com/photo-1600661653561-629509216228?w=900&q=70&auto=format&fit=crop" alt="Our work" loading="lazy"><img src="https://images.unsplash.com/photo-1607860108855-64acf2078ed9?w=900&q=70&auto=format&fit=crop" alt="Our work" loading="lazy"></div></div></section>
 <section id="visit" class="dark"><div class="wrap visit"><div><div class="eyebrow">Visit</div><h2>Where we work</h2>
 <div class="row"><span>Service area</span><span>Buda, Kyle, Austin, San Marcos, Lakeway, Dripping Springs, Wimberley and more</span></div>

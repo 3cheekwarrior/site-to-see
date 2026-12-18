@@ -3,7 +3,7 @@
 <meta name="description" content="Tacos and more at 4000 Peek Rd.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-<style>
+<link href="https://fonts.googleapis.com/css2?family=Anton&display=swap" rel="stylesheet"><style>
 :root{--a:#ff4b2b;--bg:#ffffff;--ink:#121417;--mu:#5d636b;--card:#f4f5f7;--line:#e4e6ea;--dk:#121417;--dki:#ffffff}
 *{box-sizing:border-box;margin:0;padding:0;min-width:0}
 html{scroll-behavior:smooth}
@@ -114,8 +114,28 @@ nav{top:52px}
 .mow .tick{background-image:repeating-linear-gradient(90deg,rgba(255,255,255,.07) 0 40px,transparent 40px 80px)}
 .sprinkles .hero:after{content:"";position:absolute;left:0;right:0;top:0;height:60px;background:radial-gradient(circle at 10% 30%,#ff6fae 0 3px,transparent 4px),radial-gradient(circle at 25% 70%,#ffd23f 0 3px,transparent 4px),radial-gradient(circle at 42% 40%,#5ec8ff 0 3px,transparent 4px),radial-gradient(circle at 60% 65%,#7bd389 0 3px,transparent 4px),radial-gradient(circle at 78% 35%,#ff8c42 0 3px,transparent 4px),radial-gradient(circle at 92% 60%,#c77dff 0 3px,transparent 4px);background-size:220px 60px}
 .paint .hero:after{content:"";position:absolute;left:0;right:0;bottom:0;height:18px;background:var(--a);-webkit-mask:radial-gradient(circle at 20px 0,#000 12px,transparent 13px) 0 0/48px 18px,linear-gradient(#000,#000) 0 0/100% 6px no-repeat;mask:radial-gradient(circle at 20px 0,#000 12px,transparent 13px) 0 0/48px 18px,linear-gradient(#000,#000) 0 0/100% 6px no-repeat}
+.rchip{display:inline-flex;align-items:center;gap:8px;margin-top:22px;background:rgba(0,0,0,.45);backdrop-filter:blur(6px);border:1px solid rgba(255,255,255,.25);padding:10px 16px;border-radius:999px;font-size:15px;min-height:44px}
+.rchip b{color:#ffc83d}
+.menu{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:6px 48px;padding:0;margin:0}
+.menu li{display:grid;grid-template-columns:auto auto 1fr auto;align-items:center;gap:12px;padding:16px 0;border-bottom:1px solid var(--line)}
+.menu .mi{width:38px;height:38px;border-radius:10px;display:grid;place-items:center;background:color-mix(in srgb,var(--a) 16%,transparent)}
+.menu .mi svg{width:22px;height:22px;fill:none;stroke:var(--a);stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.menu b{font-family:inherit;font-size:19px;font-weight:700}
+.menu i{border-bottom:2px dotted color-mix(in srgb,var(--ink) 35%,transparent);height:1px;align-self:end;margin-bottom:8px}
+.menu em{font-style:normal;font-weight:700;color:var(--a);font-size:14px;text-transform:uppercase;letter-spacing:.06em}
+.menu small{grid-column:2/-1;color:var(--mu);font-size:15px;margin-top:-4px}
+.rate{background:var(--card);border-block:1px solid var(--line)}
+.rwrap{display:grid;grid-template-columns:auto 1fr;gap:clamp(24px,6vw,80px);align-items:center}
+.rate .big{font:800 clamp(64px,10vw,110px)/1 Inter,system-ui,sans-serif;letter-spacing:-.03em}
+.rate .big span{font-size:.35em;color:var(--mu);margin-left:6px}
+.rate .st{color:#f5b301;font-size:30px;letter-spacing:4px;margin-top:6px}
+.rate .rq{font-size:clamp(20px,2.4vw,28px);max-width:26ch;margin-bottom:22px;line-height:1.3}
+.check .tick{background-image:conic-gradient(#0003 25%,transparent 0 50%,#0003 0 75%,transparent 0);background-size:28px 28px}
+.check .final{background-image:conic-gradient(#0002 25%,transparent 0 50%,#0002 0 75%,transparent 0);background-size:48px 48px}
+.serape .tick{background:repeating-linear-gradient(90deg,#c2185b 0 22px,#ff7a00 22px 44px,#ffc400 44px 66px,#2ec27e 66px 88px,#1f6fd6 88px 110px,#7b1fa2 110px 132px);color:#fff;text-shadow:0 1px 2px #0008}
+@media(max-width:700px){.menu{grid-template-columns:1fr}.rwrap{grid-template-columns:1fr}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}}
-</style></head><body class="papel">
+h1,h2,h3,.logo{font-family:Anton,Impact,sans-serif}h1{letter-spacing:.01em;line-height:.95}h1,h2,.logo{text-transform:uppercase}</style><script type="application/ld+json">{"@context": "https://schema.org", "@type": "LocalBusiness", "name": "El Taco Feliz", "telephone": "(346) 507-8979", "address": "4000 Peek Rd, Katy, TX 77449", "aggregateRating": {"@type": "AggregateRating", "ratingValue": "4.7", "reviewCount": "39"}}</script></head><body class="papel serape">
 <div class="pv"><span>Free preview built for <b>El Taco Feliz</b> by Site to See</span><a class="claim" href="mailto:sitetoseebusiness@gmail.com?subject=El%20Taco%20Feliz%20website">Claim this site · $250 once</a></div>
 <nav><div class="wrap"><a class="logo" href="#top">El Taco Feliz</a>
 <div class="links"><a href="#services">Services</a><a href="#why">Why us</a><a href="#gallery">Gallery</a><a href="#visit">Visit</a></div>
@@ -124,9 +144,9 @@ nav{top:52px}
 <div class="kick">Taqueria · Katy, Texas</div>
 <h1>Real tacos, made fresh.</h1><p>Tacos and more at 4000 Peek Rd.</p>
 <div class="cta"><a class="btn" href="tel:+13465078979">Call in my order</a><a class="btn alt" href="https://www.google.com/maps/dir/?api=1&destination=4000+Peek+Rd,+Katy,+TX+77449">Get directions</a></div>
-<div class="badges"><span>4.7 stars, 39 reviews</span><span>Tue-Fri 6 AM-3 PM</span><span>4000 Peek Rd</span></div></div></header>
+<a class="rchip" href="https://www.google.com/maps/search/El+Taco+Feliz+4000+Peek+Rd,+Katy,+TX+77449" target="_blank" rel="noopener"><b>★ 4.7</b> 39 Google reviews</a><div class="badges"><span>4.7 stars, 39 reviews</span><span>Tue-Fri 6 AM-3 PM</span><span>4000 Peek Rd</span></div></div></header>
 <div class="tick" aria-hidden="true"><span>Al pastor · Birria · Barbacoa · Tortas · Burritos · Salsa verde · Al pastor · Birria · Barbacoa · Tortas · Burritos · Salsa verde · Al pastor · Birria · Barbacoa · Tortas · Burritos · Salsa verde · Al pastor · Birria · Barbacoa · Tortas · Burritos · Salsa verde · </span><span>Al pastor · Birria · Barbacoa · Tortas · Burritos · Salsa verde · Al pastor · Birria · Barbacoa · Tortas · Burritos · Salsa verde · Al pastor · Birria · Barbacoa · Tortas · Burritos · Salsa verde · Al pastor · Birria · Barbacoa · Tortas · Burritos · Salsa verde · </span></div>
-<section id="services"><div class="wrap"><div class="eyebrow">Services</div><h2>On the menu</h2><p class="sample">Sample services shown. Your real list and prices go here.</p><div class="svc"><div><span class="ic"><svg viewBox="0 0 24 24"><path d="M2 17a10 10 0 0 1 20 0z"/><path d="M6 12c1-1 2 0 3-1s2 0 3-1 2 0 3-1 2 0 3 1"/></svg></span><h3>Barbacoa tacos</h3><p>Call for details and today's pricing.</p></div><div><span class="ic"><svg viewBox="0 0 24 24"><path d="M17 5c-1 0-2 1-2 2-6 0-11 5-12 13 6-1 13-5 15-11 1 0 2-1 2-2"/><path d="M17 5c0-2 1-3 2-3"/></svg></span><h3>Fajita tacos</h3><p>Call for details and today's pricing.</p></div><div><span class="ic"><svg viewBox="0 0 24 24"><path d="M2 17a10 10 0 0 1 20 0z"/><path d="M6 12c1-1 2 0 3-1s2 0 3-1 2 0 3-1 2 0 3 1"/></svg></span><h3>Chorizo and egg</h3><p>Call for details and today's pricing.</p></div><div><span class="ic"><svg viewBox="0 0 24 24"><path d="M2 17a10 10 0 0 1 20 0z"/><path d="M6 12c1-1 2 0 3-1s2 0 3-1 2 0 3-1 2 0 3 1"/></svg></span><h3>Egg potato bacon tacos</h3><p>Call for details and today's pricing.</p></div></div>
+<section id="services"><div class="wrap"><div class="eyebrow">Services</div><h2>On the menu</h2><p class="sample">Sample services shown. Your real list and prices go here.</p><ul class="menu"><li><span class="mi"><svg viewBox="0 0 24 24"><path d="M2 17a10 10 0 0 1 20 0z"/><path d="M6 12c1-1 2 0 3-1s2 0 3-1 2 0 3-1 2 0 3 1"/></svg></span><b>Barbacoa tacos</b><i></i><em>Ask</em><small>Call for details and today's pricing.</small></li><li><span class="mi"><svg viewBox="0 0 24 24"><path d="M17 5c-1 0-2 1-2 2-6 0-11 5-12 13 6-1 13-5 15-11 1 0 2-1 2-2"/><path d="M17 5c0-2 1-3 2-3"/></svg></span><b>Fajita tacos</b><i></i><em>Ask</em><small>Call for details and today's pricing.</small></li><li><span class="mi"><svg viewBox="0 0 24 24"><path d="M2 17a10 10 0 0 1 20 0z"/><path d="M6 12c1-1 2 0 3-1s2 0 3-1 2 0 3-1 2 0 3 1"/></svg></span><b>Chorizo and egg</b><i></i><em>Ask</em><small>Call for details and today's pricing.</small></li><li><span class="mi"><svg viewBox="0 0 24 24"><path d="M2 17a10 10 0 0 1 20 0z"/><path d="M6 12c1-1 2 0 3-1s2 0 3-1 2 0 3-1 2 0 3 1"/></svg></span><b>Egg potato bacon tacos</b><i></i><em>Ask</em><small>Call for details and today's pricing.</small></li></ul>
 <p class="note">Menu and prices change, so call for today's specials.</p></div></section>
 <section id="why" class="dark"><div class="wrap split"><img src="https://images.unsplash.com/photo-1565299585323-38d6b0865b47?w=1000&q=70&auto=format&fit=crop" alt="Sample photo" loading="lazy">
 <div><div class="mot"><span><svg viewBox="0 0 24 24"><path d="M2 17a10 10 0 0 1 20 0z"/><path d="M6 12c1-1 2 0 3-1s2 0 3-1 2 0 3-1 2 0 3 1"/></svg></span><span><svg viewBox="0 0 24 24"><path d="M17 5c-1 0-2 1-2 2-6 0-11 5-12 13 6-1 13-5 15-11 1 0 2-1 2-2"/><path d="M17 5c0-2 1-3 2-3"/></svg></span></div><div class="eyebrow">Why us</div><h2>Why people keep coming back</h2><div class="why"><div><h3>Top rated</h3><p>4.7 stars, 39 reviews online.</p></div><div><h3>Hours</h3><p>Tue-Fri 6 AM-3 PM; Sat 10 AM-3 PM; Mon/Sun closed.</p></div><div><h3>Where</h3><p>4000 Peek Rd, Katy, TX 77449.</p></div></div></div></div></section>
@@ -137,7 +157,7 @@ nav{top:52px}
 <div class="row"><span>Hours</span><span>Tue-Fri 6 AM-3 PM; Sat 10 AM-3 PM; Mon/Sun closed</span></div>
 <div class="cta" style="margin-top:28px"><a class="btn" href="https://www.google.com/maps/dir/?api=1&destination=4000+Peek+Rd,+Katy,+TX+77449">Get directions</a></div></div>
 <iframe class="map" loading="lazy" title="Map to El Taco Feliz" src="https://www.google.com/maps?q=4000+Peek+Rd,+Katy,+TX+77449&output=embed"></iframe></div></section>
-<section class="final"><div class="wrap"><h2></h2><p>Skip the wait. Call ahead and it is ready when you get there.</p><div class="cta" style="justify-content:center"><a class="btn" href="tel:+13465078979">Call in my order</a><a class="btn alt" style="color:inherit;box-shadow:inset 0 0 0 2px currentColor" href="tel:+13465078979">Ask about catering</a></div><p style="margin:18px 0 0;font-weight:600">(346) 507-8979</p></div></section>
+<section class="rate"><div class="wrap rwrap"><div><div class="eyebrow">What customers say</div><div class="big">4.7<span>/5</span></div><div class="st">★★★★☆</div><p>39 reviews on Google</p></div><div><p class="rq">Real reviews from real customers, straight from Google.</p><a class="btn" href="https://www.google.com/maps/search/El+Taco+Feliz+4000+Peek+Rd,+Katy,+TX+77449" target="_blank" rel="noopener">Read our Google reviews</a></div></div></section><section class="final"><div class="wrap"><h2></h2><p>Skip the wait. Call ahead and it is ready when you get there.</p><div class="cta" style="justify-content:center"><a class="btn" href="tel:+13465078979">Call in my order</a><a class="btn alt" style="color:inherit;box-shadow:inset 0 0 0 2px currentColor" href="tel:+13465078979">Ask about catering</a></div><p style="margin:18px 0 0;font-weight:600">(346) 507-8979</p></div></section>
 <footer><div class="wrap"><span>Preview by Site to See for El Taco Feliz · 4000 Peek Rd, Katy, TX 77449</span><span>(346) 507-8979</span></div></footer>
 <div class="bar"><a class="btn" href="tel:+13465078979">Call</a><a class="btn alt" href="sms:+13465078979">Text</a><a class="btn alt" href="https://www.google.com/maps/dir/?api=1&destination=4000+Peek+Rd,+Katy,+TX+77449">Map</a></div>
 </body></html>

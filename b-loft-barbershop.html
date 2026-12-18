@@ -46,6 +46,11 @@ h2{font-size:clamp(36px,5vw,60px);margin-bottom:40px;max-width:18ch}
 .why h3{font-size:26px;margin-bottom:6px}
 .why p{color:var(--mu)}
 .dark{background:var(--dk);color:var(--dki)}
+.dark .why p,.dark .row span:first-child{color:color-mix(in srgb,var(--dki) 70%,transparent)}
+.dark .row{border-color:color-mix(in srgb,var(--dki) 18%,transparent)}
+.dark .eyebrow,.kick{color:color-mix(in srgb,var(--a) 55%,#fff)}
+section,header{scroll-margin-top:70px}
+@media(max-width:560px){#nl-badge-frame{bottom:calc(74px + env(safe-area-inset-bottom))!important}}
 .dark .eyebrow{color:var(--a)}
 .gal{display:grid;grid-template-columns:2fr 1fr 1fr;grid-template-rows:240px 240px;gap:12px}
 .gal img{width:100%;height:100%;object-fit:cover;border-radius:18px;display:block}
@@ -95,7 +100,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 <p class="note">Prices and hours change, so <a href="tel:+18324376348">give the shop a call</a> for today's.</p></div></section>
 <section id="why" class="dark"><div class="wrap split"><img src="https://images.unsplash.com/photo-1621605815971-fbc98d665033?w=1000&q=70&auto=format&fit=crop" alt="Inside the shop" loading="lazy">
 <div><div class="eyebrow">Why B</div><h2>Why people keep coming back</h2><div class="why"><div><h3>Detail work</h3><p>Every cut gets the line-up and finish it deserves.</p></div><div><h3>Easy to get to</h3><p>Right on Katy Fort Bend Rd, suite 410.</p></div><div><h3>One call away</h3><p>Tap to call and get in the chair.</p></div></div></div></div></section>
-<section id="gallery"><div class="wrap"><div class="eyebrow">Gallery</div><h2>Fresh work</h2><div class="gal"><img src="https://images.unsplash.com/photo-1621605815971-fbc98d665033?w=900&q=70&auto=format&fit=crop" alt="Barber at work" loading="lazy"><img src="https://images.unsplash.com/photo-1593702275687-f8b402bf1fb5?w=900&q=70&auto=format&fit=crop" alt="Barber at work" loading="lazy"><img src="https://images.unsplash.com/photo-1512690459411-b9245aed614b?w=900&q=70&auto=format&fit=crop" alt="Barber at work" loading="lazy"><img src="https://images.unsplash.com/photo-1521490683712-35a1cb235d1c?w=900&q=70&auto=format&fit=crop" alt="Barber at work" loading="lazy"></div></div></section>
+<section id="gallery"><div class="wrap"><div class="eyebrow">Gallery</div><h2>Fresh work</h2><div class="gal"><img src="https://images.unsplash.com/photo-1593702275687-f8b402bf1fb5?w=900&q=70&auto=format&fit=crop" alt="Barber at work" loading="lazy"><img src="https://images.unsplash.com/photo-1512690459411-b9245aed614b?w=900&q=70&auto=format&fit=crop" alt="Barber at work" loading="lazy"><img src="https://images.unsplash.com/photo-1521490683712-35a1cb235d1c?w=900&q=70&auto=format&fit=crop" alt="Barber at work" loading="lazy"><img src="https://images.unsplash.com/photo-1503951914875-452162b0f3f1?w=900&q=70&auto=format&fit=crop" alt="Barber at work" loading="lazy"></div></div></section>
 <section id="visit" class="dark"><div class="wrap visit"><div><div class="eyebrow">Visit</div><h2>Come see us</h2>
 <div class="row"><span>Address</span><span>630 Katy Fort Bend Rd #410, Katy, TX 77494</span></div>
 <div class="row"><span>Phone</span><span><a href="tel:+18324376348">(832) 437-6348</a></span></div>

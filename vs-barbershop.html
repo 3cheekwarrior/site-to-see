@@ -46,6 +46,11 @@ h2{font-size:clamp(36px,5vw,60px);margin-bottom:40px;max-width:18ch}
 .why h3{font-size:26px;margin-bottom:6px}
 .why p{color:var(--mu)}
 .dark{background:var(--dk);color:var(--dki)}
+.dark .why p,.dark .row span:first-child{color:color-mix(in srgb,var(--dki) 70%,transparent)}
+.dark .row{border-color:color-mix(in srgb,var(--dki) 18%,transparent)}
+.dark .eyebrow,.kick{color:color-mix(in srgb,var(--a) 55%,#fff)}
+section,header{scroll-margin-top:70px}
+@media(max-width:560px){#nl-badge-frame{bottom:calc(74px + env(safe-area-inset-bottom))!important}}
 .dark .eyebrow{color:var(--a)}
 .gal{display:grid;grid-template-columns:2fr 1fr 1fr;grid-template-rows:240px 240px;gap:12px}
 .gal img{width:100%;height:100%;object-fit:cover;border-radius:8px;display:block}
@@ -95,7 +100,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 <p class="note">Prices and hours change, so <a href="tel:+12813468584">give the shop a call</a> for today's.</p></div></section>
 <section id="why" class="dark"><div class="wrap split"><img src="https://images.unsplash.com/photo-1503951914875-452162b0f3f1?w=1000&q=70&auto=format&fit=crop" alt="Inside the shop" loading="lazy">
 <div><div class="eyebrow">Why V&#x27;s</div><h2>Why people keep coming back</h2><div class="why"><div><h3>The full treatment</h3><p>Hot towels and a massage with your shave.</p></div><div><h3>Highly rated</h3><p>98% of reviewers recommend V's.</p></div><div><h3>Close by</h3><p>FM 1463 in Fulshear, minutes from Katy.</p></div></div></div></div></section>
-<section id="gallery"><div class="wrap"><div class="eyebrow">Gallery</div><h2>Fresh work</h2><div class="gal"><img src="https://images.unsplash.com/photo-1503951914875-452162b0f3f1?w=900&q=70&auto=format&fit=crop" alt="Barber at work" loading="lazy"><img src="https://images.unsplash.com/photo-1596728325488-58c87691e9af?w=900&q=70&auto=format&fit=crop" alt="Barber at work" loading="lazy"><img src="https://images.unsplash.com/photo-1599351431202-1e0f0137899a?w=900&q=70&auto=format&fit=crop" alt="Barber at work" loading="lazy"><img src="https://images.unsplash.com/photo-1584316712724-f5d4b188fee2?w=900&q=70&auto=format&fit=crop" alt="Barber at work" loading="lazy"></div></div></section>
+<section id="gallery"><div class="wrap"><div class="eyebrow">Gallery</div><h2>Fresh work</h2><div class="gal"><img src="https://images.unsplash.com/photo-1596728325488-58c87691e9af?w=900&q=70&auto=format&fit=crop" alt="Barber at work" loading="lazy"><img src="https://images.unsplash.com/photo-1599351431202-1e0f0137899a?w=900&q=70&auto=format&fit=crop" alt="Barber at work" loading="lazy"><img src="https://images.unsplash.com/photo-1584316712724-f5d4b188fee2?w=900&q=70&auto=format&fit=crop" alt="Barber at work" loading="lazy"><img src="https://images.unsplash.com/photo-1600948836101-f9ffda59d250?w=900&q=70&auto=format&fit=crop" alt="Barber at work" loading="lazy"></div></div></section>
 <section id="visit" class="dark"><div class="wrap visit"><div><div class="eyebrow">Visit</div><h2>Come see us</h2>
 <div class="row"><span>Address</span><span>6420 FM 1463 Suite 300, Fulshear, TX</span></div>
 <div class="row"><span>Phone</span><span><a href="tel:+12813468584">(281) 346-8584</a></span></div>

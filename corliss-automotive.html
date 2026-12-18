@@ -18,7 +18,7 @@ nav .wrap{display:flex;align-items:center;justify-content:space-between;height:6
 .logo{font-size:24px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .links{display:flex;gap:26px;font-size:15px;color:var(--mu)}
 .links a:hover{color:var(--ink)}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:var(--a);color:#fff;font:600 16px/1 Inter,system-ui,sans-serif;padding:15px 24px;border-radius:6px;white-space:nowrap;min-height:48px;transition:transform .15s}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:var(--a);color:#111;font:600 16px/1 Inter,system-ui,sans-serif;padding:15px 24px;border-radius:6px;white-space:nowrap;min-height:48px;transition:transform .15s}
 .btn:hover{transform:translateY(-1px)}
 .btn.alt{background:transparent;color:#fff;box-shadow:inset 0 0 0 2px rgba(255,255,255,.85)}
 .hero{position:relative;overflow:hidden;min-height:min(88vh,760px);display:flex;align-items:flex-end;color:#fff;background:#111 url('https://images.unsplash.com/photo-1487754180451-c456f719a1fc?w=1600&q=70&auto=format&fit=crop') center/cover}
@@ -51,7 +51,6 @@ h2{font-size:clamp(36px,5vw,60px);margin-bottom:40px;max-width:18ch}
 .dark .eyebrow,.kick{color:color-mix(in srgb,var(--a) 55%,#fff)}
 section,header{scroll-margin-top:70px}
 @media(max-width:560px){#nl-badge-frame{bottom:calc(74px + env(safe-area-inset-bottom))!important}}
-.dark .eyebrow{color:var(--a)}
 .gal{display:grid;grid-template-columns:2fr 1fr 1fr;grid-template-rows:240px 240px;gap:12px}
 .gal img{width:100%;height:100%;object-fit:cover;border-radius:8px;display:block}
 .gal img:first-child{grid-row:span 2}
@@ -60,10 +59,10 @@ section,header{scroll-margin-top:70px}
 .row span:first-child{color:var(--mu)}
 .row span:last-child{font-weight:600;text-align:right}
 .map{width:100%;min-height:380px;height:100%;border:0;border-radius:8px;filter:grayscale(1) invert(.9) contrast(.9)}
-.final{background:var(--a);color:#fff;text-align:center}
+.final{background:var(--a);color:#111;text-align:center}
 .final h2{margin:0 auto 18px;max-width:20ch}
 .final p{opacity:.85;margin-bottom:28px}
-.final .btn{background:#fff;color:var(--a)}
+.final .btn{background:#111;color:var(--a)}
 footer{padding:36px 0 40px;color:var(--mu);font-size:14px;border-top:1px solid var(--line)}
 footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 .bar{display:none}
@@ -88,7 +87,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 .svc div{position:relative;overflow:hidden}
 .ic{width:48px;height:48px;border-radius:12px;display:grid;place-items:center;background:color-mix(in srgb,var(--a) 16%,transparent);margin-bottom:16px}
 .ic svg,.mot svg{width:26px;height:26px;fill:none;stroke:var(--a);stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
-.tick{background:var(--a);color:#fff;overflow:hidden;white-space:nowrap;font:700 15px/1 Inter,system-ui,sans-serif;letter-spacing:.08em;text-transform:uppercase;padding:14px 0}
+.tick{background:var(--a);color:#111;overflow:hidden;white-space:nowrap;font:700 15px/1 Inter,system-ui,sans-serif;letter-spacing:.08em;text-transform:uppercase;padding:14px 0}
 .tick span{display:inline-block;padding-right:40px;animation:tk 30s linear infinite}
 @keyframes tk{to{transform:translateX(-50%)}}
 .pole .hero:after{content:"";position:absolute;right:max(5vw,18px);top:0;bottom:0;width:22px;background:repeating-linear-gradient(-45deg,#c8102e 0 14px,#fff 14px 28px,#1d3f8a 28px 42px,#fff 42px 56px);box-shadow:0 0 0 4px rgba(255,255,255,.15);border-radius:0 0 12px 12px;opacity:.95}
@@ -103,9 +102,16 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 .mot{display:flex;gap:10px;margin-bottom:14px}
 .mot span{width:42px;height:42px;border-radius:50%;display:grid;place-items:center;border:1.5px solid color-mix(in srgb,var(--a) 60%,transparent)}
 @media(prefers-reduced-motion:reduce){.tick span{animation:none}}
+.pv{position:sticky;top:0;z-index:40;display:flex;justify-content:center;align-items:center;gap:14px;flex-wrap:wrap;padding:8px 16px}
+.claim{background:#fff;color:#111;font-weight:700;padding:7px 14px;border-radius:999px;min-height:36px;display:inline-flex;align-items:center}
+nav{top:52px}
+.sample{font-size:13px;color:var(--mu);margin:-24px 0 24px}
+.dark .sample{color:color-mix(in srgb,var(--dki) 65%,transparent)}
+.note a{display:inline-block;padding:8px 0;min-height:44px}
+@media(max-width:560px){.pole .hero:after{width:10px;right:12px}.pole .hero .wrap{padding-right:34px}.sparkle .hero:after{display:none}nav{top:76px}.pv{font-size:12px;gap:8px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}}
 </style></head><body class="tread">
-<div class="pv">Website preview built for <b>Corliss Automotive</b> by Site to See. Not live yet.</div>
+<div class="pv"><span>Free preview built for <b>Corliss Automotive</b> by Site to See</span><a class="claim" href="mailto:sitetoseebusiness@gmail.com?subject=Corliss%20Automotive%20website">Claim this site · $250 once</a></div>
 <nav><div class="wrap"><a class="logo" href="#top">Corliss Automotive</a>
 <div class="links"><a href="#services">Services</a><a href="#why">Why us</a><a href="#gallery">Gallery</a><a href="#visit">Visit</a></div>
 <a class="btn" href="tel:+12813912783">Call (281) 391-2783</a></div></nav>
@@ -115,11 +121,11 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 <div class="cta"><a class="btn" href="tel:+12813912783">Call to book</a><a class="btn alt" href="https://www.google.com/maps/dir/?api=1&destination=5520+Franz+Rd,+Katy,+TX">Get directions</a></div>
 <div class="badges"><span>4.9 stars on Google</span><span>84 reviews</span><span>Katy, TX</span></div></div></header>
 <div class="tick" aria-hidden="true"><span>Diagnostics · Brakes · Oil changes · A/C · Engines · Transmissions · Tires · Diagnostics · Brakes · Oil changes · A/C · Engines · Transmissions · Tires · Diagnostics · Brakes · Oil changes · A/C · Engines · Transmissions · Tires · Diagnostics · Brakes · Oil changes · A/C · Engines · Transmissions · Tires · </span><span>Diagnostics · Brakes · Oil changes · A/C · Engines · Transmissions · Tires · Diagnostics · Brakes · Oil changes · A/C · Engines · Transmissions · Tires · Diagnostics · Brakes · Oil changes · A/C · Engines · Transmissions · Tires · Diagnostics · Brakes · Oil changes · A/C · Engines · Transmissions · Tires · </span></div>
-<section id="services"><div class="wrap"><div class="eyebrow">Services</div><h2>What we do best</h2><div class="svc"><div><span class="ic"><svg viewBox="0 0 24 24"><path d="M4 17a8 8 0 1 1 16 0"/><path d="M12 17l4-6"/><circle cx="12" cy="17" r="1.5"/></svg></span><h3>Diagnostics</h3><p>Check engine light? We find the real problem.</p></div><div><span class="ic"><svg viewBox="0 0 24 24"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.5 2.5-2.5-.5-.5-2.5z"/></svg></span><h3>Brakes</h3><p>Pads, rotors and full brake service.</p></div><div><span class="ic"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M4.2 4.2l2.1 2.1M17.7 17.7l2.1 2.1M2 12h3M19 12h3M4.2 19.8l2.1-2.1M17.7 6.3l2.1-2.1"/></svg></span><h3>Oil &amp; maintenance</h3><p>Oil changes and scheduled service.</p></div><div><span class="ic"><svg viewBox="0 0 24 24"><path d="M3 16v-4l2-5h14l2 5v4z"/><circle cx="7" cy="17" r="2"/><circle cx="17" cy="17" r="2"/><path d="M3 12h18"/></svg></span><h3>A/C &amp; heating</h3><p>Stay cool in the Texas heat.</p></div><div><span class="ic"><svg viewBox="0 0 24 24"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.5 2.5-2.5-.5-.5-2.5z"/></svg></span><h3>Engine &amp; transmission</h3><p>Repairs done right the first time.</p></div><div><span class="ic"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4"/><path d="M12 3v5M12 16v5M3 12h5M16 12h5"/></svg></span><h3>Tires &amp; alignment</h3><p>Get rolling straight and safe.</p></div></div>
+<section id="services"><div class="wrap"><div class="eyebrow">Services</div><h2>What we do best</h2><p class="sample">Sample services shown. Your real list and prices go here.</p><div class="svc"><div><span class="ic"><svg viewBox="0 0 24 24"><path d="M4 17a8 8 0 1 1 16 0"/><path d="M12 17l4-6"/><circle cx="12" cy="17" r="1.5"/></svg></span><h3>Diagnostics</h3><p>Check engine light? We find the real problem.</p></div><div><span class="ic"><svg viewBox="0 0 24 24"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.5 2.5-2.5-.5-.5-2.5z"/></svg></span><h3>Brakes</h3><p>Pads, rotors and full brake service.</p></div><div><span class="ic"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M4.2 4.2l2.1 2.1M17.7 17.7l2.1 2.1M2 12h3M19 12h3M4.2 19.8l2.1-2.1M17.7 6.3l2.1-2.1"/></svg></span><h3>Oil &amp; maintenance</h3><p>Oil changes and scheduled service.</p></div><div><span class="ic"><svg viewBox="0 0 24 24"><path d="M3 16v-4l2-5h14l2 5v4z"/><circle cx="7" cy="17" r="2"/><circle cx="17" cy="17" r="2"/><path d="M3 12h18"/></svg></span><h3>A/C &amp; heating</h3><p>Stay cool in the Texas heat.</p></div><div><span class="ic"><svg viewBox="0 0 24 24"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.5 2.5-2.5-.5-.5-2.5z"/></svg></span><h3>Engine &amp; transmission</h3><p>Repairs done right the first time.</p></div><div><span class="ic"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4"/><path d="M12 3v5M12 16v5M3 12h5M16 12h5"/></svg></span><h3>Tires &amp; alignment</h3><p>Get rolling straight and safe.</p></div></div>
 <p class="note">Every car is different, so <a href='tel:+12813912783'>call for a quick quote</a>.</p></div></section>
-<section id="why" class="dark"><div class="wrap split"><img src="https://images.unsplash.com/photo-1580273916550-e323be2ae537?w=1000&q=70&auto=format&fit=crop" alt="Inside the shop" loading="lazy">
+<section id="why" class="dark"><div class="wrap split"><img src="https://images.unsplash.com/photo-1580273916550-e323be2ae537?w=1000&q=70&auto=format&fit=crop" alt="Sample photo" loading="lazy">
 <div><div class="mot"><span><svg viewBox="0 0 24 24"><path d="M4 17a8 8 0 1 1 16 0"/><path d="M12 17l4-6"/><circle cx="12" cy="17" r="1.5"/></svg></span><span><svg viewBox="0 0 24 24"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.5 2.5-2.5-.5-.5-2.5z"/></svg></span><span><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M4.2 4.2l2.1 2.1M17.7 17.7l2.1 2.1M2 12h3M19 12h3M4.2 19.8l2.1-2.1M17.7 6.3l2.1-2.1"/></svg></span><span><svg viewBox="0 0 24 24"><path d="M3 16v-4l2-5h14l2 5v4z"/><circle cx="7" cy="17" r="2"/><circle cx="17" cy="17" r="2"/><path d="M3 12h18"/></svg></span><span><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4"/><path d="M12 3v5M12 16v5M3 12h5M16 12h5"/></svg></span></div><div class="eyebrow">Why Corliss</div><h2>Why people keep coming back</h2><div class="why"><div><h3>Highly rated</h3><p>4.9 stars from 84 Google reviews.</p></div><div><h3>Straight answers</h3><p>Clear explanations before any work starts.</p></div><div><h3>Local shop</h3><p>5520 Franz Rd, Katy.</p></div></div></div></div></section>
-<section id="gallery"><div class="wrap"><div class="eyebrow">Gallery</div><h2>In the shop</h2><div class="gal"><img src="https://images.unsplash.com/photo-1619642751034-765dfdf7c58e?w=900&q=70&auto=format&fit=crop" alt="Our work" loading="lazy"><img src="https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?w=900&q=70&auto=format&fit=crop" alt="Our work" loading="lazy"><img src="https://images.unsplash.com/photo-1530046339160-ce3e530c7d2f?w=900&q=70&auto=format&fit=crop" alt="Our work" loading="lazy"><img src="https://images.unsplash.com/photo-1487754180451-c456f719a1fc?w=900&q=70&auto=format&fit=crop" alt="Our work" loading="lazy"></div></div></section>
+<section id="gallery"><div class="wrap"><div class="eyebrow">Gallery</div><h2>In the shop</h2><p class="sample">Sample photos. Your own shop photos replace these.</p><div class="gal"><img src="https://images.unsplash.com/photo-1619642751034-765dfdf7c58e?w=900&q=70&auto=format&fit=crop" alt="Sample photo" loading="lazy"><img src="https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?w=900&q=70&auto=format&fit=crop" alt="Sample photo" loading="lazy"><img src="https://images.unsplash.com/photo-1530046339160-ce3e530c7d2f?w=900&q=70&auto=format&fit=crop" alt="Sample photo" loading="lazy"><img src="https://images.unsplash.com/photo-1487754180451-c456f719a1fc?w=900&q=70&auto=format&fit=crop" alt="Sample photo" loading="lazy"></div></div></section>
 <section id="visit" class="dark"><div class="wrap visit"><div><div class="eyebrow">Visit</div><h2>Come see us</h2>
 <div class="row"><span>Address</span><span>5520 Franz Rd, Katy, TX</span></div>
 <div class="row"><span>Phone</span><span><a href="tel:+12813912783">(281) 391-2783</a></span></div>
@@ -127,6 +133,6 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 <div class="cta" style="margin-top:28px"><a class="btn" href="https://www.google.com/maps/dir/?api=1&destination=5520+Franz+Rd,+Katy,+TX">Get directions</a></div></div>
 <iframe class="map" loading="lazy" title="Map to Corliss Automotive" src="https://www.google.com/maps?q=5520+Franz+Rd,+Katy,+TX&output=embed"></iframe></div></section>
 <section class="final"><div class="wrap"><h2>Car trouble? Call the shop.</h2><p>One tap and you're on the phone with us.</p><a class="btn" href="tel:+12813912783">Call (281) 391-2783</a></div></section>
-<footer><div class="wrap"><span>© 2026 Corliss Automotive · 5520 Franz Rd, Katy, TX</span><span>(281) 391-2783</span></div></footer>
+<footer><div class="wrap"><span>Preview by Site to See for Corliss Automotive · 5520 Franz Rd, Katy, TX</span><span>(281) 391-2783</span></div></footer>
 <div class="bar"><a class="btn" href="tel:+12813912783">Call now</a><a class="btn alt" href="https://www.google.com/maps/dir/?api=1&destination=5520+Franz+Rd,+Katy,+TX">Directions</a></div>
 </body></html>

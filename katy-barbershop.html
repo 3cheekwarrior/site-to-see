@@ -1,67 +1,108 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Katy Barbershop | Website preview</title>
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@700;900&family=Inter:wght@400;600&display=swap" rel="stylesheet">
-<style>:root{--brand:#9c2a2a}
-  :root{
-          /* {{BRAND COLOR}} */
-    --ink:#141414;
-    --paper:#faf7f2;
-    --muted:#6b6b6b;
-    --card:#ffffff;
-    --line:#e6e1d8;
-  }
-  *{box-sizing:border-box;margin:0;padding:0}
-  body{font-family:Inter,system-ui,sans-serif;background:var(--paper);color:var(--ink);line-height:1.55}
-  a{color:inherit}
-  .wrap{max-width:1080px;margin:0 auto;padding:0 20px}
-  header{position:sticky;top:0;background:rgba(250,247,242,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);z-index:10}
-  .nav{display:flex;align-items:center;justify-content:space-between;height:64px}
-  .logo{font-family:Archivo;font-weight:900;font-size:1.2rem;letter-spacing:-.02em}
-  .logo span{color:var(--brand)}
-  .btn{display:inline-block;background:var(--brand);color:#fff;text-decoration:none;font-weight:600;padding:12px 22px;border-radius:999px;white-space:nowrap}
-  .btn.ghost{background:transparent;color:var(--ink);border:2px solid var(--ink)}
-  .hero{padding:72px 0 56px;display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center}
-  .eyebrow{font-weight:600;color:var(--brand);text-transform:uppercase;letter-spacing:.12em;font-size:.8rem}
-  h1{font-family:Archivo;font-weight:900;font-size:clamp(2.4rem,6vw,4.2rem);line-height:1;letter-spacing:-.03em;margin:14px 0 18px}
-  .lead{font-size:1.15rem;color:var(--muted);max-width:30em}
-  .cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
-  .stars{margin-top:22px;font-size:.95rem;color:var(--muted)}
-  .stars b{color:#e8a317}
-  .photo{aspect-ratio:4/5;border-radius:20px;background:#222 center/cover no-repeat;
-    background-image:url('https://images.unsplash.com/photo-1503951914875-452162b0f3f1?w=900&q=70'); /* {{HERO PHOTO}} */}
-  section{padding:64px 0}
-  h2{font-family:Archivo;font-weight:900;font-size:clamp(1.8rem,4vw,2.6rem);letter-spacing:-.02em;margin-bottom:28px}
-  .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
-  .card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:24px}
-  .card h3{font-family:Archivo;font-size:1.15rem;margin-bottom:6px}
-  .price{color:var(--brand);font-weight:700;margin-top:10px}
-  .dark{background:var(--ink);color:#fff}
-  .dark .card{background:#1f1f1f;border-color:#2e2e2e}
-  .dark .card p{color:#bbb}
-  .info{display:grid;grid-template-columns:1fr 1fr;gap:32px}
-  table{width:100%;border-collapse:collapse}
-  td{padding:10px 0;border-bottom:1px solid var(--line)}
-  td:last-child{text-align:right;font-weight:600}
-  iframe{width:100%;height:100%;min-height:300px;border:0;border-radius:16px}
-  footer{padding:32px 0;color:var(--muted);font-size:.9rem;text-align:center}
-  .callbar{display:none}
-  @media (max-width:760px){
-    .hero{grid-template-columns:1fr;padding-top:40px}
-    .photo{aspect-ratio:16/11}
-    .grid,.info{grid-template-columns:1fr}
-    .nav .btn{display:none}
-    .callbar{display:block;position:fixed;bottom:16px;left:16px;right:16px;text-align:center;box-shadow:0 8px 24px rgba(0,0,0,.25)}
-    footer{padding-bottom:96px}
-  }
-.pv{background:#111;color:#fff;text-align:center;font-size:13px;padding:8px 16px}</style></head><body>
-<div class="pv">Website preview made for Katy Barbershop by Site to See. Not live yet.</div>
-<header><div class="wrap nav"><div class="logo">Katy Barbershop</div><a class="btn" href="tel:+12816651908">Call (281) 665-1908</a></div></header>
-<main class="wrap hero"><div><div class="eyebrow">Katy, Texas</div>
-<h1>A real traditional barbershop.</h1><p class="lead">Old-school cuts and shaves on Highway Blvd. Recommended by every customer who's reviewed us on Facebook.</p>
-<div class="cta"><a class="btn" href="tel:+12816651908">Call to book</a><a class="btn ghost" href="#visit">Get directions</a></div></div>
-<div class="photo" role="img" aria-label="Barbershop"></div></main>
-<section class="dark"><div class="wrap"><h2>Services</h2><div class="grid"><div class="card"><h3>Classic cuts</h3><div class="price">Call for price</div></div><div class="card"><h3>Hot towel shaves</h3><div class="price">Call for price</div></div><div class="card"><h3>Beard trims</h3><div class="price">Call for price</div></div><div class="card"><h3>Kids' cuts</h3><div class="price">Call for price</div></div></div></div></section>
-<section id="visit"><div class="wrap"><h2>Visit us</h2><div class="info"><div><p style="margin-bottom:18px">5817 Highway Blvd, Katy, TX</p>
-<p>Phone: (281) 665-1908</p><p style="margin-top:10px;color:var(--muted)">Hours: call ahead</p></div>
-<iframe loading="lazy" title="Map" src="https://www.google.com/maps?q=5817+Highway+Blvd,+Katy,+TX&output=embed"></iframe></div></div></section>
-<footer>Katy Barbershop · 5817 Highway Blvd, Katy, TX</footer><a class="btn callbar" href="tel:+12816651908">Call now</a></body></html>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Katy Barbershop | Katy, TX barbershop</title>
+<meta name="description" content="Classic cuts and hot towel shaves on Highway Blvd, the way a barbershop should feel.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--a:#8f2323;--bg:#f6f1e7;--ink:#1c1a16;--mu:#6d665a;--card:#fffdf8;--line:#e3dccd;--dk:#1f2a22;--dki:#f6f1e7}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}
+html{scroll-behavior:smooth}
+body{font:17px/1.6 Inter,system-ui,sans-serif;background:var(--bg);color:var(--ink);overflow-x:clip}
+a{color:inherit;text-decoration:none}
+h1,h2,h3,.logo{font-family:'DM Serif Display',Georgia,serif;line-height:1.02;}
+.wrap{max-width:1180px;margin:0 auto;padding:0 max(5vw,18px)}
+.pv{background:#111;color:#fff;font:13px/1.4 Inter,sans-serif;text-align:center;padding:8px 16px}
+.pv b{color:#fff}
+nav{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:68px;gap:16px}
+.logo{font-size:24px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.links{display:flex;gap:26px;font-size:15px;color:var(--mu)}
+.links a:hover{color:var(--ink)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:var(--a);color:#fff;font:600 16px/1 Inter,system-ui,sans-serif;padding:15px 24px;border-radius:6px;white-space:nowrap;min-height:48px;transition:transform .15s}
+.btn:hover{transform:translateY(-1px)}
+.btn.alt{background:transparent;color:#fff;box-shadow:inset 0 0 0 2px rgba(255,255,255,.85)}
+.hero{position:relative;min-height:min(88vh,760px);display:flex;align-items:flex-end;color:#fff;background:#111 url('https://images.unsplash.com/photo-1585747860715-2ba37e788b70?w=1600&q=70&auto=format&fit=crop') center/cover}
+.hero:before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.15) 0%,rgba(0,0,0,.35) 45%,rgba(0,0,0,.82) 100%)}
+.hero .wrap{position:relative;padding-bottom:clamp(40px,7vw,88px);padding-top:120px;width:100%}
+.kick{font:600 14px/1 Inter,system-ui,sans-serif;letter-spacing:.06em;color:var(--a);margin-bottom:16px;text-transform:uppercase}
+.hero h1{font-size:clamp(44px,8vw,96px);max-width:13ch}
+.hero p{font-size:clamp(17px,2vw,21px);max-width:38ch;margin:20px 0 30px;color:rgba(255,255,255,.88)}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.badges{display:flex;flex-wrap:wrap;gap:10px;margin-top:34px}
+.badges span{font-size:14px;padding:8px 14px;border-radius:999px;background:rgba(255,255,255,.12);backdrop-filter:blur(6px);border:1px solid rgba(255,255,255,.2)}
+section{padding:clamp(64px,9vw,120px) 0}
+.eyebrow{color:var(--a);font-weight:600;font-size:14px;letter-spacing:.06em;text-transform:uppercase;margin-bottom:12px}
+h2{font-size:clamp(36px,5vw,60px);margin-bottom:40px;max-width:18ch}
+.svc{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.svc div{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:28px}
+.svc h3{font-size:24px;margin-bottom:8px}
+.svc p{color:var(--mu);font-size:16px}
+.note{margin-top:24px;color:var(--mu);font-size:15px}
+.note a{color:var(--a);font-weight:600}
+.split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:center}
+.split img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:8px;display:block}
+.why{display:grid;gap:26px}
+.why div{border-top:2px solid var(--a);padding-top:16px}
+.why h3{font-size:26px;margin-bottom:6px}
+.why p{color:var(--mu)}
+.dark{background:var(--dk);color:var(--dki)}
+.dark .eyebrow{color:var(--a)}
+.gal{display:grid;grid-template-columns:2fr 1fr 1fr;grid-template-rows:240px 240px;gap:12px}
+.gal img{width:100%;height:100%;object-fit:cover;border-radius:8px;display:block}
+.gal img:first-child{grid-row:span 2}
+.visit{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(24px,4vw,56px)}
+.row{display:flex;justify-content:space-between;gap:16px;padding:16px 0;border-bottom:1px solid var(--line)}
+.row span:first-child{color:var(--mu)}
+.row span:last-child{font-weight:600;text-align:right}
+.map{width:100%;min-height:380px;height:100%;border:0;border-radius:8px;filter:none}
+.final{background:var(--a);color:#fff;text-align:center}
+.final h2{margin:0 auto 18px;max-width:20ch}
+.final p{opacity:.85;margin-bottom:28px}
+.final .btn{background:#fff;color:var(--a)}
+footer{padding:36px 0 40px;color:var(--mu);font-size:14px;border-top:1px solid var(--line)}
+footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.bar{display:none}
+@media(max-width:860px){
+ .links{display:none}
+ nav .btn{padding:12px 16px;font-size:15px;min-height:44px}
+ .svc{grid-template-columns:1fr 1fr}
+ .split,.visit{grid-template-columns:1fr}
+ .split img{aspect-ratio:16/11}
+ .gal{grid-template-columns:1fr 1fr;grid-template-rows:200px 160px 160px}
+ .gal img:first-child{grid-column:span 2;grid-row:auto}
+}
+@media(max-width:560px){
+ .svc{grid-template-columns:1fr}
+ nav .btn{display:none}
+ .bar{display:grid;grid-template-columns:1fr 1fr;gap:10px;position:fixed;left:0;right:0;bottom:0;z-index:30;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:color-mix(in srgb,var(--bg) 94%,transparent);backdrop-filter:blur(10px);border-top:1px solid var(--line)}
+ .bar .btn{width:100%}
+ .bar .btn.alt{color:var(--ink);box-shadow:inset 0 0 0 2px var(--line)}
+ footer{padding-bottom:110px}
+ .gal{grid-template-rows:180px 140px 140px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}}
+</style></head><body>
+<div class="pv">Website preview built for <b>Katy Barbershop</b> by Site to See. Not live yet.</div>
+<nav><div class="wrap"><a class="logo" href="#top">Katy Barbershop</a>
+<div class="links"><a href="#services">Services</a><a href="#why">Why us</a><a href="#gallery">Gallery</a><a href="#visit">Visit</a></div>
+<a class="btn" href="tel:+12816651908">Call (281) 665-1908</a></div></nav>
+<header class="hero" id="top"><div class="wrap">
+<div class="kick">Barbershop · Katy, Texas</div>
+<h1>A real traditional barbershop.</h1><p>Classic cuts and hot towel shaves on Highway Blvd, the way a barbershop should feel.</p>
+<div class="cta"><a class="btn" href="tel:+12816651908">Call to book</a><a class="btn alt" href="https://www.google.com/maps/dir/?api=1&destination=5817+Highway+Blvd,+Katy,+TX">Get directions</a></div>
+<div class="badges"><span>Traditional shop</span><span>Recommended on Facebook</span><span>Highway Blvd</span></div></div></header>
+<section id="services"><div class="wrap"><div class="eyebrow">Services</div><h2>What we do best</h2><div class="svc"><div><h3>Classic cut</h3><p>Clipper or scissor, done the old-school way.</p></div><div><h3>Fade</h3><p>Clean blends, low, mid or high.</p></div><div><h3>Hot towel shave</h3><p>Warm lather, straight razor, hot towel finish.</p></div><div><h3>Beard trim</h3><p>Shaped and lined to match your cut.</p></div><div><h3>Kids' cuts</h3><p>Patient barbers for first cuts and up.</p></div><div><h3>Seniors</h3><p>Comfortable, no-rush service.</p></div></div>
+<p class="note">Prices and hours change, so <a href="tel:+12816651908">give the shop a call</a> for today's.</p></div></section>
+<section id="why" class="dark"><div class="wrap split"><img src="https://images.unsplash.com/photo-1622286342621-4bd786c2447c?w=1000&q=70&auto=format&fit=crop" alt="Inside the shop" loading="lazy">
+<div><div class="eyebrow">Why Katy</div><h2>Why people keep coming back</h2><div class="why"><div><h3>Old-school craft</h3><p>The traditional barbershop experience in Katy.</p></div><div><h3>Trusted locally</h3><p>Every Facebook reviewer recommends the shop.</p></div><div><h3>Easy to find</h3><p>5817 Highway Blvd, near old town Katy.</p></div></div></div></div></section>
+<section id="gallery"><div class="wrap"><div class="eyebrow">Gallery</div><h2>Fresh work</h2><div class="gal"><img src="https://images.unsplash.com/photo-1622286342621-4bd786c2447c?w=900&q=70&auto=format&fit=crop" alt="Barber at work" loading="lazy"><img src="https://images.unsplash.com/photo-1605497788044-5a32c7078486?w=900&q=70&auto=format&fit=crop" alt="Barber at work" loading="lazy"><img src="https://images.unsplash.com/photo-1567894340315-735d7c361db0?w=900&q=70&auto=format&fit=crop" alt="Barber at work" loading="lazy"><img src="https://images.unsplash.com/photo-1595476108010-b4d1f102b1b1?w=900&q=70&auto=format&fit=crop" alt="Barber at work" loading="lazy"></div></div></section>
+<section id="visit" class="dark"><div class="wrap visit"><div><div class="eyebrow">Visit</div><h2>Come see us</h2>
+<div class="row"><span>Address</span><span>5817 Highway Blvd, Katy, TX</span></div>
+<div class="row"><span>Phone</span><span><a href="tel:+12816651908">(281) 665-1908</a></span></div>
+<div class="row"><span>Hours</span><span>Call for today's hours</span></div>
+<div class="cta" style="margin-top:28px"><a class="btn" href="https://www.google.com/maps/dir/?api=1&destination=5817+Highway+Blvd,+Katy,+TX">Get directions</a></div></div>
+<iframe class="map" loading="lazy" title="Map to Katy Barbershop" src="https://www.google.com/maps?q=5817+Highway+Blvd,+Katy,+TX&output=embed"></iframe></div></section>
+<section class="final"><div class="wrap"><h2>Ready for a fresh cut?</h2><p>One tap and you're on the phone with the shop.</p><a class="btn" href="tel:+12816651908">Call (281) 665-1908</a></div></section>
+<footer><div class="wrap"><span>© 2026 Katy Barbershop · 5817 Highway Blvd, Katy, TX</span><span>(281) 665-1908</span></div></footer>
+<div class="bar"><a class="btn" href="tel:+12816651908">Call now</a><a class="btn alt" href="https://www.google.com/maps/dir/?api=1&destination=5817+Highway+Blvd,+Katy,+TX">Directions</a></div>
+</body></html>
